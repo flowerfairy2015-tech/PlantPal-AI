@@ -1,0 +1,6 @@
+{
+  "name": "PlantPal AI",
+  "description": "Mobile-friendly plant identification and care assistant using your device's camera.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
